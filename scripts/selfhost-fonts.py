@@ -14,6 +14,8 @@ Safe: aborts without touching files if the fetch yields an implausibly small res
 """
 import re, os, time, urllib.request
 
+import utils.transport
+import utils.session
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.normpath(os.path.join(HERE, "..", "frontend"))
 OUT_DIR = os.path.join(ROOT, "public", "fonts")
